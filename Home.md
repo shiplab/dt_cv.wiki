@@ -1,6 +1,6 @@
 Example of sensor JSON schema...
 
-`
+```json
 {
   "Package": {
     "Header": {
@@ -95,4 +95,4 @@ Example of sensor JSON schema...
     }]
   }
 }
-`
+```
