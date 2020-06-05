@@ -75,7 +75,7 @@ Example of sensor JSON schema...
       "TabularData": [{
         "NumberOfDataSet": "1",
         "NumberOfDataChannel": "2",
-        "NumberOfDataSet": ["0010", "0020"],
+        "DataChannelID": ["0010", "0020"],
         "DataSet": [{
           "TimeStamp": "2016-01-04T00:00:00Z",
           "Value": ["101", "210"]
