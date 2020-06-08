@@ -1,5 +1,8 @@
-Example of sensor JSON schema...
+Example of Data Channel List schema in JSON.
+```json
+```
 
+Example of Time Series Data schema in JSON.
 ```json
 {
   "Package": {
@@ -96,3 +99,7 @@ Example of sensor JSON schema...
   }
 }
 ```
+
+Notes
+
+SystemConfiguration - Reference to the system configuration such as OS, RDBMS.
