@@ -59,7 +59,7 @@ Example of sensor JSON schema...
           "Value": "HIGH"
         }, {
           "TimeStamp": "2016-01-03T12:00:00Z",
-          "DataChannelID": "0011",
+          "DataChannelID": "0021",
           "Value": "HIGH"
         }, {
           "TimeStamp": "2016-01-04T00:00:00Z",
