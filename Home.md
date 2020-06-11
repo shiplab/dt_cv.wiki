@@ -113,7 +113,6 @@ Example of Data Channel List schema in JSON.
     }
   }
 }
-
 ```
 
 Example of Time Series Data schema in JSON.
