@@ -5,7 +5,7 @@ Example of Data Channel List schema in JSON.
     "Header": {
       "ShipID": "IM01234567",
       "DataChannelListID": {
-        "ID": "DataChannel List. xml",
+        "ID": "DataChannelList. xml",
         "TimeStamp": "2016-01-01T00:00:00Z"
       },
       "Author": "Author 1",
@@ -37,7 +37,7 @@ Example of Data Channel List schema in JSON.
           },
           "Range": {
             "High": "150.0",
-            "Low": "0.0",
+            "Low": "0.0"
           },
           "Unit": {
             "UnitSymbol": "C",
