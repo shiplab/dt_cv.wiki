@@ -1,5 +1,7 @@
 Motion tracking is not at a regular interval.
 
+GLTF is not linked to ISO automatically. It could be if there are very formalized rules that can be processed algorithmically.
+
 Example of Data Channel List schema in JSON.
 ```json
 {
@@ -14,7 +16,7 @@ Example of Data Channel List schema in JSON.
       "DateCreated": "2015-12-01T00:00:00Z",
       "nr:CustomHeaderElement": "Vender specific headers"
     },
-    "DataChannelList": {
+  "DataChannelList": {
       "DataChannel": [{
         "DataChannelID": {
           "LocalID": "/Naming_Rule/ME/Air Cooler 1/CFW/OUT/Temp",
