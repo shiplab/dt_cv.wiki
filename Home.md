@@ -1,3 +1,5 @@
+Motion tracking is not at a regular interval.
+
 Example of Data Channel List schema in JSON.
 ```json
 {
