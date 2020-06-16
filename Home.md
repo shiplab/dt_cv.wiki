@@ -1,6 +1,24 @@
+This is an example of a simple digital twin toy boat. The digital twin tracks the boat motion with a web camera to discover its position in 3 degrees of freedom, heave, surge and pitch. Once the positions are extracted, they can be used to reproduce the motion in real-time in a simulation environment and other applications.
+
+The digital twin is based on open standards that ensure a wide compatibility with a wide range of devices and aiming to support systematic development of digital twins for complex maritime applications.
+
+### References
+Standards
+* https://www.khronos.org/gltf/
+* https://www.iso.org/standard/66406.html
+
+Motion tracking
+* https://docs.opencv.org/master/dd/d00/tutorial_js_video_display.html
+* https://docs.opencv.org/3.4/df/def/tutorial_js_meanshift.html
+
+Water shader visualization
+* https://github.com/jbouny/ocean
+
 Motion tracking is not at a regular interval.
 
 GLTF is not linked to ISO automatically. It could be if there are very formalized rules that can be processed algorithmically.
+
+Calibration is not formalized.
 
 Example of Data Channel List schema in JSON.
 ```json
