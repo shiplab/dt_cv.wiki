@@ -225,4 +225,4 @@ A universal ID can be assembled by composing an URL with the ID pieces: `[protoc
 
 Do not take these for the official templates of the data packages. Refer to the official ISO document instead.
 
-Next: [[ISO-19848]] - Previous: [[Dashboard]]
+Previous: [[ISO-19848]] - Nex: [[Dashboard]]
