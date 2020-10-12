@@ -1,6 +1,6 @@
 This is an example of a simple digital twin toy boat. The digital twin tracks the boat motion with a web camera to discover its position in 3 degrees of freedom, heave, surge and pitch. The digital twin is based on open standards that ensure a wide compatibility with a wide range of devices and aiming to support systematic development of digital twins for complex maritime applications.
 
-### Table of contents
+## Table of contents
 1. Data schema
     1. [[Content packages]]
     2. [[Vessel Information System]]
@@ -12,7 +12,7 @@ This is an example of a simple digital twin toy boat. The digital twin tracks th
 4. Monitoring application
     1. [[Dashboard]]
 
-### References
+## References
 Standards
 * https://data.dnvgl.com/dnvgl-vis/
 * https://www.khronos.org/gltf/
