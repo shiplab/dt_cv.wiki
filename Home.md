@@ -4,6 +4,15 @@ The digital twin is based on open standards that ensure a wide compatibility wit
 
 GLTF is not linked to ISO automatically. It could be if there are very formalized rules that can be processed algorithmically.
 
+1. Data schema
+    1. Content packages
+    2. Vessel Information System
+2. Boat model (hull)
+3. Motion states
+    1. ISO 19848
+    2. Templates
+4. Monitoring application
+
 The ISO 19848 document specifies that regular measuring intervals are expected for consecutive sensor readings. This was not the case with this example, since the tracking algorithm converges at different interval thorough the video streaming. In any case, the structure of the standard structure was able to accommodate the variable time step without any modifications.
 
 ### References
