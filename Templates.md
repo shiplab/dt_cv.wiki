@@ -1,6 +1,6 @@
 1. [Data Channel List](#data-channel-list)
-2. Time Series Data
-3. Comments
+2. [Time Series Data](#time-series-data)
+3. [Comments](#comments)
 
 ## Data Channel List
 Example of Data Channel List schema in JSON.
