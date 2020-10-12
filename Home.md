@@ -6,7 +6,7 @@ This is an example of a simple digital twin toy boat. The digital twin tracks th
     2. [[Vessel Information System]]
 2. Boat model
     1. [[Hull]]
-3. Motion states
+3. Boat motion states
     1. [[ISO 19848]]
     2. [[Templates]]
 4. Monitoring application
