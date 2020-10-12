@@ -1,0 +1,1 @@
+GLTF is not linked to ISO automatically. It could be if there are very formalized rules that can be processed algorithmically.
