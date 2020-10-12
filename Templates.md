@@ -1,4 +1,4 @@
-1. [Data Channel List](#datachannellist)
+1. [Data Channel List](#data-channel-list)
 2. Time Series Data
 3. Comments
 
