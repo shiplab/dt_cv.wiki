@@ -19,6 +19,7 @@ The ISO 19848 document specifies that regular measuring intervals are expected f
 
 ### References
 Standards
+* https://data.dnvgl.com/dnvgl-vis/
 * https://www.khronos.org/gltf/
 * https://www.iso.org/standard/66405.html
 * https://www.iso.org/standard/66406.html
