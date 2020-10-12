@@ -1,3 +1,8 @@
+1. [Data Channel List](#datachannellist)
+2. Time Series Data
+3. Comments
+
+## Data Channel List
 Example of Data Channel List schema in JSON.
 ```json
 {
@@ -115,6 +120,7 @@ Example of Data Channel List schema in JSON.
 }
 ```
 
+## Time Series Data
 Example of Time Series Data schema in JSON.
 ```json
 {
@@ -213,8 +219,8 @@ Example of Time Series Data schema in JSON.
 }
 ```
 
-Notes
+## Comments
 
-A universal ID can be assembled by composing an URL with the ID pieces: [protocol] "//" domain ShipID LocalID. LocalID is generated according to a naming rule. The provided examples are [DNV GL-VIS](https://data.dnvgl.com/dnvgl-vis/) and JSMEA MAC.
+A universal ID can be assembled by composing an URL with the ID pieces: `[protocol] "//" domain ShipID LocalID`. `LocalID` is generated according to a naming rule. The provided examples are DNV GL-VIS and JSMEA MAC. `SystemConfiguration` is a reference to the system configuration such as OS, RDBMS.
 
-SystemConfiguration is a reference to the system configuration such as OS, RDBMS.
+Do not take these for the official templates of the data packages. Refer to the official ISO document instead.
