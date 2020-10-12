@@ -2,11 +2,9 @@ This is an example of a simple digital twin toy boat. The digital twin tracks th
 
 The digital twin is based on open standards that ensure a wide compatibility with a wide range of devices and aiming to support systematic development of digital twins for complex maritime applications.
 
-Motion tracking is not at a regular interval.
-
 GLTF is not linked to ISO automatically. It could be if there are very formalized rules that can be processed algorithmically.
 
-Calibration is not formalized.
+The ISO 19848 document specifies that regular measuring intervals are expected for consecutive sensor readings. This was not the case with this example, since the tracking algorithm converges at different interval thorough the video streaming. In any case, the structure of the standard structure was able to accommodate the variable time step without any modifications.
 
 ### References
 Standards
