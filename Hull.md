@@ -16,4 +16,4 @@ This application supports two file formats for 3D models, the STL and the glTF (
 
 We must note that the glTF format takes the upwards direction of the 3D model as aligned with the y axis, i.e., y up. This is inconsistent with the dominant convention in naval architecture, z up. This can be adjusted by applying a rotation to the 3D model once it is imported to the visualization, such as in the monitoring dashboard app.
 
-Previous: [[Vessel-Information-System]] - Next: [[ISO-19848]]
+Previous: [[Ship-Specification]] - Next: [[ISO-19848]]
