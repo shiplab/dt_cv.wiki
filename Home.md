@@ -17,6 +17,7 @@ This is a simple digital twin of a toy boat. The digital twin tracks the boat mo
 Standards
 * https://data.dnvgl.com/dnvgl-vis/
 * https://www.khronos.org/gltf/
+* https://www.3dsystems.com/quickparts/learning-center/what-is-stl-file
 * https://www.iso.org/standard/66405.html
 * https://www.iso.org/standard/66406.html
 
