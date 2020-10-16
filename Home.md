@@ -5,7 +5,8 @@ This is a simple digital twin of a toy boat. The digital twin tracks the boat mo
     1. [[Content packages]]
     2. [[Vessel Information System]]
 2. Boat model
-    1. [[Hull]]
+    1. [[Ship Specification]]
+    2. [[Hull]]
 3. Boat motion states
     1. [[ISO 19848]]
     2. [[Templates]]
