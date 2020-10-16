@@ -10,111 +10,147 @@ Example of Data Channel List schema in JSON.
     "Header": {
       "ShipID": "IM01234567",
       "DataChannelListID": {
-        "ID": "DataChannelList. xml",
+        "ID": "DataChannelList.xml",
         "TimeStamp": "2016-01-01T00:00:00Z"
       },
       "Author": "Author 1",
       "DateCreated": "2015-12-01T00:00:00Z",
       "nr:CustomHeaderElement": "Vender specific headers"
     },
-  "DataChannelList": {
-      "DataChannel": [{
-        "DataChannelID": {
-          "LocalID": "/Naming_Rule/ME/Air Cooler 1/CFW/OUT/Temp",
-          "ShortID": "0010",
-          "NameObject": {
-            "NamingRule": "Naming_Rule",
-            "nr:CustomNameObject": "Vender specific NameObject"
-          }
-        },
-        "Property": {
-          "DataChannel Type": {
-            "Type": "Inst",
-            "UpdateCycle": "1"
-          },
-          "Format": {
-            "Type": "Decimal",
-            "Restriction": {
-              "FractionDigits": "1",
-              "Max Inclusive": "200.0",
-              "Min Inclusive": "-150.0"
+    "DataChannelList": {
+      "DataChannel": [
+        {
+          "DataChannelID": {
+            "LocalID": "/Naming_Rule/MainEngine/AirCooler1/CoolingFreshWater/OUT/Temp",
+            "ShortID": "0010",
+            "NameObject": {
+              "NamingRule": "Naming_Rule",
+              "nr:CustomNameObject": "Vender specific NameObject"
             }
           },
-          "Range": {
-            "High": "150.0",
-            "Low": "0.0"
-          },
-          "Unit": {
-            "UnitSymbol": "C",
-            "QuantityName": "Temperature"
-          },
-          "Name": "M/E #1 Air Cooler CFW OUT Temp",
-          "Remarks": " Location: ECR, Manufacturer: AAA Company, Type: TYPE-AAA",
-          "nr:CustomProperty Element": "Vender specific Property"
-        }
-      }, {
-        "DataChannelID": {
-          "LocalID": "/Naming_Rule/ME/Air Cooler 1/CFW/Out/Press",
-          "ShortID": "0020",
-          "NameObject": {
-            "NamingRule": "Naming_Rule",
-            "nr:CustomNameObject": "Vender specific NameObject"
+          "Property": {
+            "DataChannel Type": {
+              "Type": "Inst",
+              "UpdateCycle": "1"
+            },
+            "Format": {
+              "Type": "Decimal",
+              "Restriction": {
+                "FractionDigits": "1",
+                "Max Inclusive": "200.0",
+                "Min Inclusive": "-150.0"
+              }
+            },
+            "Range": {
+              "High": "150.0",
+              "Low": "0.0"
+            },
+            "Unit": {
+              "UnitSymbol": "°C",
+              "QuantityName": "Temperature"
+            },
+            "QualityCoding": "OPC_Quality",
+            "Name": "M/E #1 Air Cooler CFW OUT Temp",
+            "Remarks": "Location: ECR, Manufacturer: AAA Company, Type: TYPE-AAA",
+            "nr:CustomProperty Element": "Vender specific Property"
           }
         },
-        "Property": {
-          "DataChannel Type": {
-            "Type": "Average",
-            "UpdateCycle": "60",
-            "CalculationPeriod": "3600"
-          },
-          "Format": {
-            "Type": "Integer",
-            "Restriction": {
-              "FractionDigits": "1",
-              "MaxInclusive": "200.0",
-              "MinInclusive": "-150.0"
+        {
+          "DataChannelID": {
+            "LocalID": "/Naming_Rule/MainEngine/AirCooler1/CoolingFreshWater/Out/Press",
+            "ShortID": "0020",
+            "NameObject": {
+              "NamingRule": "Naming_Rule",
+              "nr:CustomNameObject": "Vender specific NameObject"
             }
           },
-          "Range": {
-            "High": "150.0",
-            "Low": "0.0"
-          },
-          "Unit": {
-            "UnitSymbol": "°C",
-            "QuantityName": "Temp"
-          },
-          "Name": " M/E #1 Air Cooler CFW OUT Average Temp",
-          "Remarks": " Location: ECR, Manufacturer: AAA Company, Type: TYPE-AAA",
-          "nr:CustomPropertyElement": "Vender specific Propert"
-        }
-      }, {
-        "DataChannelID": {
-          "LocalID": "/Naming Rule/ME/Air Cooler1/CFW/Out/Temp/Alarm",
-          "ShortID": "0011",
-          "NameObject": {
-            "NamingRule": "Naming_Rule",
-            "nr: CustomNameObject": "Vender specific NameObject"
+          "Property": {
+            "DataChannelType": {
+              "Type": "Average",
+              "UpdateCycle": "60",
+              "CalculationPeriod": "3600"
+            },
+            "Format": {
+              "Type": "Integer",
+              "Restriction": {
+                "FractionDigits": "1",
+                "MaxInclusive": "200.0",
+                "MinInclusive": "-150.0"
+              }
+            },
+            "Range": {
+              "High": "150.0",
+              "Low": "0.0"
+            },
+            "Unit": {
+              "UnitSymbol": "°C",
+              "QuantityName": "Temp"
+            },
+            "QualityCoding": "OPC_QUALITY",
+            "Name": "M/E #1 Air Cooler CFW OUT Average Temp",
+            "Remarks": "Location: ECR, Manufacturer: AAA Company, Type: TYPE-AAA",
+            "nr:CustomPropertyElement": "Vender specific Property"
           }
         },
-        "Property": {
-          "DataChannel Type": {
-            "Type": "Alarm"
-          },
-          "Format": {
-            "Type": "String",
-            "Restriction": {
-              "Enumeration": [
-                "High",
-                "Low",
-                "Normal"
-              ]
+        {
+          "DataChannelID": {
+            "LocalID": "/Naming_Rule/MainEngine/AirCooler1/CoolingFreshWater/Outlet/Temp/Alert",
+            "ShortID": "0011",
+            "NameObject": {
+              "NamingRule": "Naming_Rule",
+              "nr: CustomNameObject": "Vender specific NameObject"
             }
           },
-          "Name": " M/E #1 Air Cooler CFW OUT Temp Status ",
-          "Remarks": " Location: ECR, Manufacturer: AAA Company, Type : TYPE-AAA",
-          "nr: CustomPropertyElement": "Vender specific Property"
+          "Property": {
+            "DataChannelType": {
+              "Type": "Alert"
+            },
+            "Format": {
+              "Type": "String",
+              "Restriction": {
+                "Enumeration": [
+                  "High",
+                  "Low",
+                  "Normal"
+                ]
+              }
+            },
+            "QualityCoding": "OPC_QUALITY",
+            "Name": "M/E #1 Air Cooler CFW OUT Temp Status ",
+            "Remarks": "Location: ECR, Manufacturer: AAA Company, Type : TYPE-AAA",
+            "nr: CustomPropertyElement": "Vender specific Property"
+          }
+        },
+        {
+          "DataChannelID": {
+            "LocalID": "/Naming_Rule/MainEngine/AirCooler1/CoolingFreshWater/Outlet/Press/Alert",
+            "ShortID": "0021",
+            "NameObject": {
+              "NamingRule": "Naming_Rule",
+              "nr: CustomNameObject": "Vender specific NameObject"
+            }
+          },
+          "Property": {
+            "DataChannel Type": {
+              "Type": "Alert"
+            },
+            "Format": {
+              "Type": "String",
+              "Restriction": {
+                "Enumeration": [
+                  "High",
+                  "Low",
+                  "Normal"
+                ]
+              }
+            },
+            "QualityCoding": "OPC_QUALITY",
+            "Name": "M/E #1 Air Cooler CFW OUT Press Status",
+            "Remarks": "Location: ECR, Manufacturer: AAA Company, Type : TYPE-AAA",
+            "nr: CustomPropertyElement": "Vender specific Property"
+          }
         }
-      }]
+      ]
     }
   }
 }
@@ -223,6 +259,6 @@ Example of Time Series Data schema in JSON.
 
 A universal ID can be assembled by composing an URL with the ID pieces: `[protocol] "//" domain ShipID LocalID`. `LocalID` is generated according to a naming rule. The provided examples are DNV GL-VIS and JSMEA MAC. `SystemConfiguration` is a reference to the system configuration such as OS, RDBMS.
 
-Do not take these templates for normative, refer to the official ISO document instead.
+Do not take these templates for normative, refer to the official ISO document instead. Note also that there is one inconsistency. The second `DataChannelID` in the data channel list has a `LocalID` that suggests it measures the outlet pressure, but the remaining of the properties describe it as if it measuring a temperature.
 
 Previous: [[ISO-19848]] - Next: [[Dashboard]]
