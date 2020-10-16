@@ -255,11 +255,11 @@ Example of Time Series Data schema in JSON.
         "DataSet": [{
           "TimeStamp": "2016-01-03T00:00:00Z",
           "Value": ["100.8"],
-          "Quality": ["0", "0"]
+          "Quality": ["0"]
         }, {
           "TimeStamp": "2016-01-03T12:00:00Z",
           "Value": ["101.0"],
-          "Quality": ["0", "0"]
+          "Quality": ["0"]
         }]
       }]
     }]
