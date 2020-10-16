@@ -29,7 +29,7 @@ Example of Data Channel List schema in JSON.
             }
           },
           "Property": {
-            "DataChannel Type": {
+            "DataChannelType": {
               "Type": "Inst",
               "UpdateCycle": "1"
             },
@@ -131,7 +131,7 @@ Example of Data Channel List schema in JSON.
             }
           },
           "Property": {
-            "DataChannel Type": {
+            "DataChannelType": {
               "Type": "Alert"
             },
             "Format": {
