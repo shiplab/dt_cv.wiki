@@ -1,20 +1,5 @@
 This is a simple digital twin of a toy boat. The digital twin tracks the boat motion with a web camera to discover its position in 3 degrees of freedom: heave, surge and pitch. The digital twin is based on open standards which aim to support systematic development of digital twins of complex maritime systems while ensuring compatibility with a wide range of devices.
 
-## Table of contents
-1. [App schema](#app-schema)
-    1. [Data content](#data-content)
-    2. [Vessel Information System](#vessel-information-system)
-2. [Boat model](#boat-model)
-    1. [Ship specification](#ship-specification)
-    2. [Hull](#hull)
-3. [Boat motion states](#boat-motion-states)
-    1. [ISO 19848](#iso-19848)
-4. [Monitoring application](#monitoring-application)
-    1. [Dashboard](#dashboard)
-4. [References](#references)
-5. Annex
-    1. [[ISO 19848 Templates]]
-
 ## App schema
 
 ### Data Content
