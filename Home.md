@@ -1,17 +1,17 @@
 This is a simple digital twin of a toy boat. The digital twin tracks the boat motion with a web camera to discover its position in 3 degrees of freedom: heave, surge and pitch. The digital twin is based on open standards which aim to support systematic development of digital twins of complex maritime systems while ensuring compatibility with a wide range of devices.
 
 ## Table of contents
-1. App schema
-    1. [[Data schema]]
-    2. [[Vessel Information System]]
-2. Boat model
-    1. [[Ship specification]]
-    2. [[Hull]]
-3. Boat motion states
-    1. [[ISO 19848]]
-4. Monitoring application
-    1. [[Dashboard]]
-4. References
+1. [App schema](#app-schema)
+    1. [Data content](#data-content)
+    2. [Vessel Information System](#vessel-information-system)
+2. [Boat model](#boat-model)
+    1. [Ship specification](#ship-specification)
+    2. [Hull](#hull)
+3. [Boat motion states #boat-motion-states
+    1. [ISO 19848](#iso-19848)
+4. [Monitoring application](#monitoring-application)
+    1. [Dashboard](#dashboard)
+4. [References](#references)
 5. Annex
     1. [[ISO 19848 Templates]]
 
@@ -29,7 +29,6 @@ The data packages include tag that allow them to be mapped to different taxonomi
 The boat representation in this example includes two packages: a specification with general vessel dimensions and a 3D model of the toy boat hull. The [specification](../blob/master/data/VesselSpecification.json) is not actively used in this example, but puts forward an early draft of how general ship data can be handled according to the standards used here.
 
 ### Hull
-
 The hull model includes a JSON package with metadata and the corresponding 3D model. The [metadata](../blob/master/data/Hull.json) contains the identification tags, coordinate positions and links to the 3D files. The 3D models can be stored in two different formats: STL and glTF (Graphics Library Transmission Format). While STL supports only the geometry in tessellated form, glTF supports entire scenes with assemblies, colors, materials and lights. Both formats can be stored as binary or text. The glTF format uses two extensions: .gltf for text, which follows a JSON schema, and .glb for binary. We provide three sample files for the hull 3D model:
 * [STL](https://github.com/icarofonseca/dt_cv/blob/master/data/hull.stl)
 * [glTF as JSON](https://github.com/icarofonseca/dt_cv/blob/master/data/hull.gltf)
@@ -40,12 +39,16 @@ We must note that the glTF format takes the upwards direction of the 3D model as
 ## Boat motion states
 
 ### ISO 19848
-
 The ISO 19848 (Ships and marine technology — Standard data for shipboard machinery and equipment) was used to model the boat positions in 3 DOF: surge, heave and pitch. The standard defines two types of packages: data channel list and time series data. The data channel list contains the metadata about the sensor setup. It describes the meaning and physical units of the variables being measured, the expected range of the values and their identification tags, among others. A time series data package stores a collection of readings extracted from the sensor setup. We provide one sample file of each package type:
 * [MotionTrackingChannel](../blob/master/data/MotionTrackingChannel.json): the data channel description for the three measured positions.
 * [DemoLog](../blob/master/data/DemoLog.json): the positions captured from a [video](../blob/master/data/demo.mp4) of the boat, stored in tabular form containing the time label and corresponding positions for that instant.
 
 The ISO 19848 text specifies that regular measuring intervals are expected for consecutive sensor readings. This is not the case with this example, since the tracking algorithm converges at different intervals thorough the video depending on the number of iterations it requires to identify the boat on a given frame. In any case, the standard time series template was able to accommodate the variable time step without any modifications. A remark indicating this was added to the demo log itself.
+
+## Monitoring application
+
+### Dashboard
+Once the positions are extracted, they can be used to reproduce the motion in real-time in a simulation environment and other applications.
 
 ## References
 Standards
