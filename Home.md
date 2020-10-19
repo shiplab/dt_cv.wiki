@@ -16,7 +16,7 @@ This is a simple digital twin of a toy boat. The digital twin tracks the boat mo
 # App schema
 
 ## Data Content
-In general, the content in a digital twin can be organized in four groups: a digital representation of the asset, measured states from the asset, measured states from its operating environment and the simulations or analyses making use of such data. This example stores the digital representation of the asset and its measured states as JSON packages, with links to external files when necessary. The monitoring dashboard is provided as a web-application. No environment (i.e., water) data was necessary for the development. The [data schema](../../blob/master/data/Schema.json) groups the packages according to their domain and following a flat hierarchy. This package-based modular approach aims to enable gradual development of digital twins with flexibility for choice of different taxonomies.
+In general, the content in a digital twin can be organized in four groups: a digital representation of the asset, measured states from the asset, measured states from its operating environment and the simulations or analyses making use of such data. This example stores the digital representation of the asset and its measured states as JSON packages, with links to external files when necessary. The monitoring dashboard is provided as a web-application. No environment (i.e., water) data was necessary for the development. The [data schema](../blob/master/data/Schema.json) groups the packages according to their domain and following a flat hierarchy. This package-based modular approach aims to enable gradual development of digital twins with flexibility for choice of different taxonomies.
 
 ## References
 Standards
