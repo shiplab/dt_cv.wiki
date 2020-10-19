@@ -2,4 +2,4 @@ In general, the content in a digital twin can be organized in four groups: a dig
 
 The [data schema](https://github.com/icarofonseca/dt_cv/blob/master/data/Schema.json) groups the packages according to their domain and following a flat hierarchy. The data packages include tag that allow them to be mapped to different taxonomies, for example the SFI by SpecTec or VIS by DNV-GL. This package-based modular approach aims to enable gradual development of digital twins with flexibility for choice of different taxonomies.
 
-Next: [[Vessel-Information-System]]
+Next: [[Vessel Information System]]
