@@ -7,7 +7,6 @@ The digital boat representation consists in the JSON objects and the correspondi
   }
 } 
 ```
-The tags stored in the package data allows linking to the data schema. We expect that in the future these tags will enable automatic hierarchical organization of the data according to the suitable hierarchy, in this case VIS.
 
 This application supports two file formats for 3D models, the STL and the glTF (Graphics Library Transmission Format). While the STL supports only the geometry in tessellated form, glTF supports entire scenes with assemblies, colors, materials and lights. Both formats can be stored as binary or text. The glTF format uses two extensions: .gltf for text, which follows a JSON schema, and .glb for binary. We provide three sample files for the hull 3D model:
 * [STL](https://github.com/icarofonseca/dt_cv/blob/master/data/hull.stl).
