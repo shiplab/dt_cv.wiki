@@ -1,3 +1,0 @@
-The data packages include tag that allow them to be mapped to different taxonomies, for example SFI by SpecTec or Vessel Information System (VIS) by DNV-GL. VIS follows an operational view and organizes the data primarily according to a functional hierarchy. The data packages in this example contain tags that allow them to be mapped to the exact functional leaf inside VIS. The final VIS hierarchy linking all the data packages is stored in a [JSON file](https://github.com/icarofonseca/dt_cv/blob/master/data/VIS.json).
-
-Previous: [[Data Content]] - Next: [[Ship Specification]]
