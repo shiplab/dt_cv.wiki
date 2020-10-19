@@ -9,9 +9,11 @@ This is a simple digital twin of a toy boat. The digital twin tracks the boat mo
     2. [[Hull]]
 3. Boat motion states
     1. [[ISO 19848]]
-    2. [[Templates]]
 4. Monitoring application
     1. [[Dashboard]]
+4. References
+5. Annex
+    1. [[ISO 19848 Templates]]
 
 ## App schema
 
