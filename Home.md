@@ -31,11 +31,21 @@ The boat representation in this example includes two packages: a specification w
 ### Hull
 
 The hull model includes a JSON package with metadata and the corresponding 3D model. The [metadata](../blob/master/data/Hull.json) contains the identification tags, coordinate positions and links to the 3D files. The 3D models can be stored in two different formats: STL and glTF (Graphics Library Transmission Format). While STL supports only the geometry in tessellated form, glTF supports entire scenes with assemblies, colors, materials and lights. Both formats can be stored as binary or text. The glTF format uses two extensions: .gltf for text, which follows a JSON schema, and .glb for binary. We provide three sample files for the hull 3D model:
-* [STL](https://github.com/icarofonseca/dt_cv/blob/master/data/hull.stl).
-* [glTF as JSON](https://github.com/icarofonseca/dt_cv/blob/master/data/hull.gltf).
-* [glTF as binary](https://github.com/icarofonseca/dt_cv/blob/master/data/hull.glb).
+* [STL](https://github.com/icarofonseca/dt_cv/blob/master/data/hull.stl)
+* [glTF as JSON](https://github.com/icarofonseca/dt_cv/blob/master/data/hull.gltf)
+* [glTF as binary](https://github.com/icarofonseca/dt_cv/blob/master/data/hull.glb)
 
 We must note that the glTF format takes the upwards direction of the 3D model as aligned with the y axis, i.e., y up. This is inconsistent with the dominant convention in naval architecture, z up, but can be adjusted by applying a rotation to the 3D model once it is imported to the visualization.
+
+## Boat motion states
+
+### ISO 19848
+
+The ISO 19848 (Ships and marine technology — Standard data for shipboard machinery and equipment) was used to model the boat positions in 3 DOF: surge, heave and pitch. The standard defines two types of packages: data channel list and time series data. The data channel list contains the metadata about the sensor setup. It describes the meaning and physical units of the variables being measured, the expected range of the values and their identification tags, among others. A time series data package stores a collection of readings extracted from the sensor setup. We provide one sample file of each package type:
+* [MotionTrackingChannel](../blob/master/data/MotionTrackingChannel.json): the data channel description for the three measured positions.
+* [DemoLog](../blob/master/data/DemoLog.json): the positions captured from a [video](../blob/master/data/demo.mp4) of the boat, stored in tabular form containing the time label and corresponding positions for that instant.
+
+The ISO 19848 text specifies that regular measuring intervals are expected for consecutive sensor readings. This is not the case with this example, since the tracking algorithm converges at different intervals thorough the video depending on the number of iterations it requires to identify the boat on a given frame. In any case, the standard time series template was able to accommodate the variable time step without any modifications. A remark indicating this was added to the demo log itself.
 
 ## References
 Standards
