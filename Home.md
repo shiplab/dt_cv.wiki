@@ -2,7 +2,7 @@ This is a simple digital twin of a toy boat. The digital twin tracks the boat mo
 
 ## Table of contents
 1. App schema
-    1. [[Content packages]]
+    1. [[Data Content]]
     2. [[Vessel Information System]]
 2. Boat model
     1. [[Ship Specification]]
