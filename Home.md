@@ -7,7 +7,7 @@ This is a simple digital twin of a toy boat. The digital twin tracks the boat mo
 2. [Boat model](#boat-model)
     1. [Ship specification](#ship-specification)
     2. [Hull](#hull)
-3. [Boat motion states]#boat-motion-states
+3. [Boat motion states](#boat-motion-states)
     1. [ISO 19848](#iso-19848)
 4. [Monitoring application](#monitoring-application)
     1. [Dashboard](#dashboard)
