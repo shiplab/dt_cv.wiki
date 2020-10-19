@@ -1,0 +1,3 @@
+In general, a digital twin contains a digital representation of the asset, measured states from the asset and from its operating environment, and the simulations or analyses making use of such data. Here we store the data as JSON packages, with links to external files when necessary, and provide a monitoring dashboard as a web-application. The [data schema](https://github.com/icarofonseca/dt_cv/blob/master/data/Schema.json) groups all the packages according to domain following a relatively flat hierarchy inside each domain 
+
+This approach aims to create m
