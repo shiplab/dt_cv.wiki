@@ -2,3 +2,4 @@
 ======
 
 * [[Home]]
+* [[ISO 19848 templates]]
