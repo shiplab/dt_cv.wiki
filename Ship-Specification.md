@@ -1,3 +1,3 @@
 The boat representation in this example includes two packages: a specification with general vessel dimensions and a 3D model of the toy boat hull. The [specification](https://github.com/icarofonseca/dt_cv/blob/master/data/VesselSpecification.json) is not actively used in this example, but puts forward an early draft of how general ship data can be handled according to the standards used here.
 
-Previous: [[Vessel-Information-System]] - Next: [[Hull]]
+Previous: [[Vessel Information System]] - Next: [[Hull]]
