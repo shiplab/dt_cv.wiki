@@ -1,8 +1,6 @@
 This is a simple digital twin of a toy boat. The digital twin tracks the boat motion with a web camera to discover its position in 3 degrees of freedom: heave, surge and pitch. The digital twin is based on open standards which aim to support systematic development of digital twins of complex maritime systems while ensuring compatibility with a wide range of devices.
 
 # Table of contents
-1. App schema
-    1. [[Data content]]
     2. [[Vessel Information System]]
 2. Boat model
     1. [[Ship specification]]
@@ -17,6 +15,10 @@ This is a simple digital twin of a toy boat. The digital twin tracks the boat mo
 
 ## Data Content
 In general, the content in a digital twin can be organized in four groups: a digital representation of the asset, measured states from the asset, measured states from its operating environment and the simulations or analyses making use of such data. This example stores the digital representation of the asset and its measured states as JSON packages, with links to external files when necessary. The monitoring dashboard is provided as a web-application. No environment (i.e., water) data was necessary for the development. The [data schema](../blob/master/data/Schema.json) groups the packages according to their domain and following a flat hierarchy. This package-based modular approach aims to enable gradual development of digital twins with flexibility for choice of different taxonomies.
+
+## Vessel Information System
+
+The data packages include tag that allow them to be mapped to different taxonomies, for example SFI by SpecTec or Vessel Information System (VIS) by DNV-GL. VIS follows an operational view and organizes the data primarily according to a functional hierarchy. The data packages in this example contain tags that allow them to be mapped to the exact functional leaf inside VIS. The final VIS hierarchy linking all the data packages is stored in a [JSON file](../blob/master/data/VIS.json).
 
 ## References
 Standards
