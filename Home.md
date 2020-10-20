@@ -15,9 +15,9 @@ The boat representation in this example includes two packages: a specification w
 
 ### Hull
 The hull model includes a JSON package with metadata and the corresponding 3D model. The [metadata](../blob/master/data/Hull.json) contains the identification tags, coordinate positions and links to the 3D files. The 3D models can be stored in two different formats: STL and glTF (Graphics Library Transmission Format). While STL supports only the geometry in tessellated form, glTF supports entire scenes with assemblies, colors, materials and lights. Both formats can be stored as binary or text. The glTF format uses two extensions: .gltf for text, which follows a JSON schema, and .glb for binary. We provide three sample files for the hull 3D model:
-* [STL](../blob/master/data/hull.stl)
-* [glTF as JSON](../blob/master/data/hull.gltf)
-* [glTF as binary](../blob/master/data/hull.glb)
+* [STL](../blob/master/data/3D/hull.stl)
+* [glTF as JSON](../blob/master/data/3D/hull.gltf)
+* [glTF as binary](../blob/master/data/3D/hull.glb)
 
 We must note that the glTF format takes the upwards direction of the 3D model as aligned with the y axis, i.e., y up. This is inconsistent with the dominant convention in naval architecture, z up, but can be adjusted by applying a rotation to the 3D model once it is imported to the visualization.
 
