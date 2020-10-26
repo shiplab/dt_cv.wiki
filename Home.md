@@ -11,7 +11,7 @@ The data packages include tag that allow them to be mapped to different taxonomi
 ## Boat model
 
 ### Ship specification
-The boat representation in this example includes two packages: a specification with general vessel dimensions and a 3D model of the toy boat hull. The [specification](../blob/master/data/VesselSpecification.json) is not actively used in this example, but puts forward an early draft of how general ship data can be handled according to the standards used here.
+The boat representation in this example includes two packages: a specification with general vessel dimensions and a 3D model of the toy boat hull. In this example the [specification](../blob/master/data/VesselSpecification.json) is used only to extract the model's draft and overall length, but it puts forward an early draft of how general ship data can be handled according to the standards used here.
 
 ### Hull
 The hull model includes a JSON package with metadata and the corresponding 3D model. The [metadata](../blob/master/data/Hull.json) contains the identification tags, coordinate positions and links to the 3D files. The 3D models can be stored in two different formats: STL and glTF (Graphics Library Transmission Format). While STL supports only the geometry in tessellated form, glTF supports entire scenes with assemblies, colors, materials and lights. Both formats can be stored as binary or text. The glTF format uses two extensions: .gltf for text, which follows a JSON schema, and .glb for binary. We provide two sample files for the hull 3D model:
