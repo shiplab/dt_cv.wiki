@@ -1,4 +1,4 @@
-[[[https://github.com/shiplab/vesseljs/blob/master/examples/images/barquinho.png]]](http://shiplab.ntnu.co)
+[[[https://github.com/icarofonseca/dt_cv/blob/master/images/logo.png]]](http://shiplab.ntnu.co)
 ======
 
 * [[Home]]
