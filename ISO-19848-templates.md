@@ -220,18 +220,17 @@ Example of Time Series Data schema in JSON.
           "TimeStamp": "2016-01-01T12:00:01Z",
           "DataChannelID": "0011",
           "Value": "HIGH",
-          "Quality": ["0"]
+          "Quality": "0"
         }, {
           "TimeStamp": "2016-01-03T12:00:01Z",
           "DataChannelID": "0021",
           "Value": "HIGH",
-          "Quality": ["0"]
-
+          "Quality": "0"
         }, {
           "TimeStamp": "2016-01-01T12:00:023Z",
           "DataChannelID": "0011",
           "Value": "NORMAL",
-          "Quality": ["0"]
+          "Quality": "0"
         }]
       }
     }, {
