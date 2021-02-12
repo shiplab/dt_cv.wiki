@@ -1,4 +1,4 @@
-[[[https://github.com/icarofonseca/dt_cv/blob/master/images/logo.png]]](http://shiplab.ntnu.co)
+[[[https://github.com/icarofonseca/dt_cv/blob/master/images/logo_shiplab.png]]](http://shiplab.ntnu.co)
 ======
 
 * [[Home]]
