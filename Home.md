@@ -36,7 +36,7 @@ The [monitoring application](https://icarofonseca.github.io/dt_cv/) receives a v
 Once the positions are obtained from the video, they are used to feed different interfaces on the monitoring dashboard. A visualization created with [Three.js](https://threejs.org/) shows the boat position in a scene with the 3D model of the hull. A chart created with [ZingChart](https://www.zingchart.com/) shows the positions as time series. Some warnings are also displayed in case any of the positions surpasses the threshold ranges specified in the sensor metadata.
 
 ## Annex 1: streaming configuration
-The application supports streaming of the aquarium video, so the monitoring can be accessed from different machines. The [VLC media player](https://www.videolan.org/vlc/index.html) was configured to capture and stream the video according to the instructions on [this page](https://www.lifewire.com/set-up-webcam-web-page-3464515). However, as a default configuration of web-browsers, a client cannot manipulate the streamed video with the computer vision algorithm if it comes from a source outside the localhost (see Cross-Origin Resource Sharing or CORS). We used [NGINX](https://www.nginx.com/) to set up a reverse proxy which adds the CORS headings that allow the video to be processed by the monitoring application. You can access the NGINX configuration file [here](../blob/master/snippets/nginx.conf).
+Read about the [[streaming configuration]].
 
 ## Annex 2: sensor log templates
 Access the [[ISO 19848 templates]].
