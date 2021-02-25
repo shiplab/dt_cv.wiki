@@ -27,13 +27,20 @@ The ISO 19848 (Ships and marine technology — Standard data for shipboard machi
 
 The ISO 19848 text specifies that regular measuring intervals are expected for consecutive sensor readings. This is not the case with this example, since the tracking algorithm converges at different intervals thorough the video depending on the number of iterations it requires to identify the boat on a given frame. In any case, the standard time series template was able to accommodate the variable time step without any modifications. A remark indicating this was added to the demo log itself.
 
-## Monitoring dashboard
+## Web Applications
+Once the positions are obtained from the video, they are used to feed different interfaces on the monitoring dashboard. A visualization created with [Three.js](https://threejs.org/) shows the boat position in a scene with the 3D model of the hull. A chart created with [ZingChart](https://www.zingchart.com/) shows the positions as time series. Some warnings are also displayed in case any of the positions surpasses the threshold ranges specified in the sensor metadata.
+
+### Aquarium: Monitoring dashboard
 The [monitoring application](https://icarofonseca.github.io/dt_cv/) receives a video showing the boat and extracts its positions in 3 DOF with the computer vision algorithm Camshift. You can access the source code [here](../blob/master/index.html). Three different modes are available in the application:
 * Capture: processes the video captured by the camera plugged to the computer.
 * Demo: plays a [video excerpt](../blob/master/data/demo.mp4) recorded from the aquarium setup and shows the corresponding boat positions stored in a [demo log](https://github.com/icarofonseca/dt_cv/blob/master/data/DemoLog.json). The purpose of this button is to illustrate the app functionality. It does not execute the Camshift algorithm, as the positions are already stored in the JSON file.
-* Stream: fetches the video from a remote server connected to the aquarium setup. This functionality is currently working only at the NTNU campus in Ålesund.
+* Stream: fetches the video from a remote server connected to the aquarium setup. This functionality is currently working only on the Eduroam network at NTNU in Ålesund.
 
-Once the positions are obtained from the video, they are used to feed different interfaces on the monitoring dashboard. A visualization created with [Three.js](https://threejs.org/) shows the boat position in a scene with the 3D model of the hull. A chart created with [ZingChart](https://www.zingchart.com/) shows the positions as time series. Some warnings are also displayed in case any of the positions surpasses the threshold ranges specified in the sensor metadata.
+## Basin: Monitoring and control dashboard
+
+
+## Basin: Experiment replay
+
 
 ## Annex 1: streaming configuration
 Read about the [[streaming configuration]].
