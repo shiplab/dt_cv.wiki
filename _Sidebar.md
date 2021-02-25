@@ -2,4 +2,5 @@
 ======
 
 * [[Home]]
+* [[Streaming configuration]]
 * [[ISO 19848 templates]]
