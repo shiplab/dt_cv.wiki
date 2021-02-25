@@ -36,10 +36,10 @@ The [monitoring application](https://icarofonseca.github.io/dt_cv/) receives a v
 * Demo: plays a [video excerpt](../blob/master/data/demo.mp4) recorded from the aquarium setup and shows the corresponding boat positions stored in a [demo log](https://github.com/icarofonseca/dt_cv/blob/master/data/DemoLog.json). The purpose of this button is to illustrate the app functionality. It does not execute the Camshift algorithm, as the positions are already stored in the JSON file.
 * Stream: fetches the video from a remote server connected to the aquarium setup. This functionality is currently working only on the Eduroam network at NTNU in Ålesund.
 
-## Basin: Monitoring and control dashboard
+### Basin: Monitoring and control dashboard
+The interface shows a visualization with ship motions and propulsion system parameters in real-time. It also allows the user to define a setpoint for station keeping with the DP system.
 
-
-## Basin: Experiment replay
+### Basin: Experiment replay
 
 
 ## Annex 1: streaming configuration
