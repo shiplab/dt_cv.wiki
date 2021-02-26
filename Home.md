@@ -19,14 +19,14 @@ The specifications were written as sketches of how general ship data could be st
 ## 3D models
 Each ship component or relevant geometry is represented by a JSON package with metadata and the corresponding 3D model. The metadata contains the identification tags, coordinate positions and links to the 3D files. The examples store 3D models in two different formats: STL and glTF (Graphics Library Transmission Format). While STL supports only the geometry in tessellated form, glTF supports entire scenes with assemblies, colors, materials and lights. Both formats can be stored as binary or text. The glTF format uses two extensions: .gltf for text, which follows a JSON schema, and .glb for binary. We must note that the glTF format takes the upwards direction of the 3D model as aligned with the y axis, i.e., y up. This is inconsistent with the dominant convention in naval architecture, z up, but can be adjusted by applying a rotation to the 3D model once it is imported to the visualization.
 
-#### Toy boat
-The toy boat is represented by a 3D model of its overall hull shape:
+**Toy boat**: the toy boat is represented by a 3D model of its overall hull shape.
+
+Hull:
 * [Metadata](../blob/master/data/aquarium/Hull.json)
 * [3D model in STL](../blob/master/data/aquarium/3D/Hull.stl)
 * [3D model in GLB](../blob/master/data/aquarium/3D/Hull.glb)
 
-#### PSV model
-The glTF format allows inclusion of assemblies with articulations for movement. This functionality has been used to create a 3D model of the azimuth thruster with one axis centered on the casing bearing and a second on the propeller's center. This allows animation of both propeller and azimuth rotations with a single GLB file.
+**PSV model**: the glTF format allows inclusion of assemblies with articulations for movement. This functionality has been used to create a 3D model of the azimuth thruster with one axis centered on the casing bearing and a second on the propeller's center. This allows animation of both propeller and azimuth rotations with a single GLB file.
 
 Hull:
 * [Metadata](../blob/master/data/basin/Hull.json)
@@ -44,15 +44,13 @@ Tunnel thruster:
 # Sensor states
 The examples used *ISO 19848: Ships and marine technology — Standard data for shipboard machinery and equipment* to model the data collected by the various sensors in the experiment. The standard defines two types of packages: data channel list and time series data. The data channel list contains the metadata about the sensor setup. It describes the meaning and physical units of the variables being measured, the expected range of the values and their identification tags, among others. A time series data package stores a collection of readings extracted in one of two forms: tabular data for sensor readings at a regular interval and event data for irregular data such as alarms and setpoint commands.
 
-#### Aquarium
-The example collects the boat positions in 3 DOF: surge, heave and pitch. The ISO 19848 text specifies that regular measuring intervals are expected for consecutive sensor readings in tabular data. This is not the case with this example, since the tracking algorithm converges at different intervals thorough the video depending on the number of iterations it requires to identify the boat on a given frame. In any case, the standard template was able to accommodate the variable time step without any modifications. A remark indicating this was added to the demo log itself.
+**Aquarium**: the example collects the boat positions in 3 DOF: surge, heave and pitch. The ISO 19848 text specifies that regular measuring intervals are expected for consecutive sensor readings in tabular data. This is not the case with this example, since the tracking algorithm converges at different intervals thorough the video depending on the number of iterations it requires to identify the boat on a given frame. In any case, the standard template was able to accommodate the variable time step without any modifications. A remark indicating this was added to the demo log itself.
 
 Motion tracking with positions from the demo [video](../blob/master/data/aquarium/demo.mp4):
 * [Metadata](../blob/master/data/aquarium/MotionTrackingChannel.json)
 * [Time series data](../blob/master/data/aquarium/MotionTrackingLog.json)
 
-#### Wave basin
-The wave basin measures the PSV position in 6 DOF (surge, sway, heave, roll, pitch, yaw), the water elevation, the propulsion RPM, azimuth angles and target setpoint for the dynamic positioning. In order to reduce storage and streaming bandwidth, the wave characteristics were calculated and saved instead of the entire water elevation log. Furthermore, while the RPM and azimuth data are functional on the streaming application, they have not been saved during the experiments, so the corresponding log is unfortunately not available.
+**Wave basin**: the wave basin measures the PSV position in 6 DOF (surge, sway, heave, roll, pitch, yaw), the water elevation, the propulsion RPM, azimuth angles and target setpoint for the dynamic positioning. In order to reduce storage and streaming bandwidth, the wave characteristics were calculated and saved instead of the entire water elevation log. Furthermore, while the RPM and azimuth data are functional on the streaming application, they have not been saved during the experiments, so the corresponding log is unfortunately not available.
 
 Motion tracking and DP setpoint from the demo [video](../blob/master/data/basin/demo.mp4):
 * [Metadata](../blob/master/data/basin/MotionTrackingChannel.json)
@@ -74,12 +72,12 @@ The [monitoring application](https://shiplab.github.io/dt_cv/aquarium_demo) rece
 * Demo: plays a video excerpt recorded from the aquarium setup and shows the corresponding boat positions stored in a demo log. The purpose of this mode is to illustrate the app functionality. It does not execute the Camshift algorithm, as the positions have already been stored in a JSON log.
 * Stream: fetches the video from a remote server connected to the aquarium setup. This functionality is currently working only on the Eduroam network at NTNU in Ålesund.
 
-## Basin: monitoring and control dashboard
+## Wave basin: monitoring and control dashboard
 The [interface](https://shiplab.github.io/dt_cv/basin_client) is used to monitor and control the model PSV during an experiment. It shows a 3D visualization with ship motions and propulsion system parameters in real-time and also allows the user to define a setpoint for station keeping with the DP system. This interface proved very useful by allowing debugging and testing of the experimental setup. For example, it helped to identify if the model was drifting towards an undesired position out of the field of view of the motion tracking system and thus risking getting out of control by breaking the DP feedback loop. The situations could then be quickly addressed from the appication itself.
 
 During experiments, the digital twin app can be used to perform some basic optimization of motion response. The user selects a decoupled motion mode they desire to minimize and the application maneuvers the ship towards the heading which will minimize that motion mode based on the stored BEM results. In the future the optimization could be improved to minimize the coupled motions on a given position of the ship, for example, the point where a crane is being operated.
 
-## Basin: experiment replay
+## Wave basin: experiment replay
 The [experiment replay](https://shiplab.github.io/dt_cv/basin_client) shows a demo with a video recording of an experiment, the corresponding data and some validation plots. The page briefly introduces the experimental setup and simplifications. 
 
 # Annex 1: streaming configuration
