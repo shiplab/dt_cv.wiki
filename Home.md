@@ -37,7 +37,7 @@ The [monitoring application](https://icarofonseca.github.io/dt_cv/) receives a v
 * Stream: fetches the video from a remote server connected to the aquarium setup. This functionality is currently working only on the Eduroam network at NTNU in Ålesund.
 
 ### Basin: Monitoring and control dashboard
-The interface shows a visualization with ship motions and propulsion system parameters in real-time. It also allows the user to define a setpoint for station keeping with the DP system.
+The interface is used to monitor and control the model PSV. During an experiment, it shows a 3D visualization with ship motions and propulsion system parameters in real-time and also allows the user to define a setpoint for station keeping with the DP system. This interface proved very useful by allowing debugging and testing of the experimental setup. For example, it helped to identify if the model was drifting towards an undesired position out of the field of view of the motion tracking system and thus risking getting out of control by breaking the DP feedback loop. The situations could then be quickly addressed from the digital twin interface itself.
 
 ### Basin: Experiment replay
 
