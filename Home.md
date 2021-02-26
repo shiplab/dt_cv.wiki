@@ -1,6 +1,6 @@
 This is a simple digital twin of a toy boat. The digital twin tracks the boat motion with a web camera to discover its position in 3 degrees of freedom: heave, surge and pitch. The digital twin is based on open standards which aim to support systematic development of digital twins of complex maritime systems while ensuring compatibility with a wide range of devices.
 
-# Data Content
+# Data content
 In general, the content in a digital twin can be organized in four groups: digital representation of the asset, measured states from the asset, measured states from its operating environment and the simulations or analyses making use of such data. This example stores the digital representation of the asset and its measured states as JSON packages, with links to external files when necessary. The monitoring dashboard is provided as a web-application, which is also listed inside the digital twin data as a package with remarks and identification. No environment (i.e., water) data was necessary for the development. The [data schema](../blob/master/data/Schema.json) groups the packages according to their domain and following a flat hierarchy. This modular approach based on packages aims to enable gradual development of digital twins with flexibility for choice of different taxonomies.
 
 The related files are stored in a local folder.
@@ -51,7 +51,7 @@ Motion tracking with positions from the demo [video](../blob/master/data/aquariu
 * [Metadata](../blob/master/data/aquarium/MotionTrackingChannel.json)
 * [Time series data](../blob/master/data/aquarium/MotionTrackingLog.json)
 
-#### Wave Basin
+#### Wave basin
 The wave basin measures the PSV position in 6 DOF (surge, sway, heave, roll, pitch, yaw), the water elevation, the propulsion RPM, azimuth angles and target setpoint for the dynamic positioning. In order to reduce storage and streaming bandwidth, the wave characteristics were calculated and saved instead of the entire water elevation log. Furthermore, while the RPM and azimuth data are functional on the streaming application, they have not been saved during the experiments, so the corresponding log is unfortunately not available.
 
 Motion tracking and DP setpoint from the demo [video](../blob/master/data/basin/demo.mp4):
@@ -62,21 +62,24 @@ Wave characteristics:
 * [Metadata](../blob/master/data/basin/WaveChannel.json)
 * [Time series data](../blob/master/data/basin/WaveLog.json)
 
-# Web Applications
+# Analysis results
+
+
+# Web applications
 The web applications provide a dashboard for monitoring and control of the digital twin based on the data collected during the experiments. The dashboard displays a 3D visualization showing the current state of the experiment (ship position, waves, propulsion system) created with [Three.js](https://threejs.org/). It also provides a few charts created with [ZingChart](https://www.zingchart.com/) showing the positions as time series.
 
-## Aquarium: Monitoring dashboard
+## Aquarium: monitoring dashboard
 The [monitoring application](https://shiplab.github.io/dt_cv/aquarium_demo) receives a video showing the boat and extracts its positions in 3 DOF with the computer vision algorithm Camshift. The app also shows some warnings in case any of the positions surpasses the threshold ranges specified in the motion tracking metadata. Three different modes are available in the application:
 * Capture: processes the video captured by the camera plugged to the computer.
 * Demo: plays a video excerpt recorded from the aquarium setup and shows the corresponding boat positions stored in a demo log. The purpose of this mode is to illustrate the app functionality. It does not execute the Camshift algorithm, as the positions have already been stored in a JSON log.
 * Stream: fetches the video from a remote server connected to the aquarium setup. This functionality is currently working only on the Eduroam network at NTNU in Ålesund.
 
-## Basin: Monitoring and control dashboard
+## Basin: monitoring and control dashboard
 The [interface](https://shiplab.github.io/dt_cv/basin_client) is used to monitor and control the model PSV during an experiment. It shows a 3D visualization with ship motions and propulsion system parameters in real-time and also allows the user to define a setpoint for station keeping with the DP system. This interface proved very useful by allowing debugging and testing of the experimental setup. For example, it helped to identify if the model was drifting towards an undesired position out of the field of view of the motion tracking system and thus risking getting out of control by breaking the DP feedback loop. The situations could then be quickly addressed from the appication itself.
 
 During experiments, the digital twin app can be used to perform some basic optimization of motion response. The user selects a decoupled motion mode they desire to minimize and the application maneuvers the ship towards the heading which will minimize that motion mode based on the stored BEM results. In the future the optimization could be improved to minimize the coupled motions on a given position of the ship, for example, the point where a crane is being operated.
 
-## Basin: Experiment replay
+## Basin: experiment replay
 The [experiment replay](https://shiplab.github.io/dt_cv/basin_client) shows a demo with a video recording of an experiment, the corresponding data and some validation plots. The page briefly introduces the experimental setup and simplifications. 
 
 # Annex 1: streaming configuration
