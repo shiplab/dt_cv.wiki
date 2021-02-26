@@ -14,7 +14,7 @@ The asset representation comprises metadata providing textual description about 
 ## Ship specification
 The specifications were written as sketches of how general ship data could be stored according to the standards used here. They contain IMO number, main dimensions and other design parameters. When creating the visualizations, such parameters are used to position the 3D models according to the design draft and to apply the movement to the center of gravity.
 * [Toy boat](../blob/master/data/aquarium/VesselSpecification.json)
-* [Model PSV](../blob/master/data/basin/VesselSpecification.json)
+* [PSV model](../blob/master/data/basin/VesselSpecification.json)
 
 ## 3D models
 Each ship component or relevant geometry is represented by a JSON package with metadata and the corresponding 3D model. The metadata contains the identification tags, coordinate positions and links to the 3D files. The examples store 3D models in two different formats: STL and glTF (Graphics Library Transmission Format). While STL supports only the geometry in tessellated form, glTF supports entire scenes with assemblies, colors, materials and lights. Both formats can be stored as binary or text. The glTF format uses two extensions: .gltf for text, which follows a JSON schema, and .glb for binary. We must note that the glTF format takes the upwards direction of the 3D model as aligned with the y axis, i.e., y up. This is inconsistent with the dominant convention in naval architecture, z up, but can be adjusted by applying a rotation to the 3D model once it is imported to the visualization.
