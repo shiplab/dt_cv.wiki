@@ -17,13 +17,13 @@ The specifications were written as sketches of how general ship data could be st
 ### 3D models
 Each ship component or relevant geometry is represented by a JSON package with metadata and the corresponding 3D model. The metadata contains the identification tags, coordinate positions and links to the 3D files. The examples store 3D models in two different formats: STL and glTF (Graphics Library Transmission Format). While STL supports only the geometry in tessellated form, glTF supports entire scenes with assemblies, colors, materials and lights. Both formats can be stored as binary or text. The glTF format uses two extensions: .gltf for text, which follows a JSON schema, and .glb for binary. We must note that the glTF format takes the upwards direction of the 3D model as aligned with the y axis, i.e., y up. This is inconsistent with the dominant convention in naval architecture, z up, but can be adjusted by applying a rotation to the 3D model once it is imported to the visualization.
 
-### Toy boat
+#### Toy boat
 The toy boat is represented by a 3D model of its overall hull shape:
 * [Metadata](../blob/master/data/aquarium/Hull.json)
 * [3D model in STL](../blob/master/data/aquarium/3D/Hull.stl)
 * [3D model in GLB](../blob/master/data/aquarium/3D/Hull.glb)
 
-### PSV model
+#### PSV model
 The glTF format allows inclusion of assemblies with articulations for movement. This functionality has been used to create a 3D model of the azimuth thruster with one axis centered on the casing bearing and a second on the propeller's center. This allows animation of both propeller and azimuth rotations with a single GLB file.
 
 Hull:
