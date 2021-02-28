@@ -1,0 +1,1 @@
+[Ship Design and Operation Lab](http://shiplab.ntnu.co), NTNU in Ålesund.
