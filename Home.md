@@ -1,12 +1,18 @@
-This is a simple digital twin of a toy boat. The digital twin tracks the boat motion with a web camera to discover its position in 3 degrees of freedom: heave, surge and pitch. The digital twin is based on open standards which aim to support systematic development of digital twins of complex maritime systems while ensuring compatibility with a wide range of devices.
+This repo presents two early examples of standard-based digital twins. The first one tracks the motion of a toy boat with a web camera to discover its position in 3 degrees of freedom (DOF): heave, surge and pitch. The second monitors and controls an experiment with a model PSV on a wave basin with 6 DOF (surge, sway, heave, roll, pitch, yaw), dynamic positioning (azimuth, propeller rotations) and wave characteristics. In the future, we expect this standard-based approach to support development of digital twins for complex maritime systems while ensuring compatibility with a wide range of systems.
+
+
+
 
 # Data content
 In general, the content in a digital twin can be organized in four groups: digital representation of the asset, measured states from the asset, measured states from its operating environment and the simulations or analyses making use of such data. This example stores the digital representation of the asset and its measured states as JSON packages, with links to external files when necessary. The monitoring dashboard is provided as a web-application, which is also listed inside the digital twin data as a package with remarks and identification. No environment (i.e., water) data was necessary for the development. The [data schema](../blob/master/data/Schema.json) groups the packages according to their domain and following a flat hierarchy. This modular approach based on packages aims to enable gradual development of digital twins with flexibility for choice of different taxonomies.
 
-The related files are stored in a local folder.
+The related files are stored in a local folder, but in the future a database may be used.
 
 # Vessel Information System
 The data packages include tag that allow them to be mapped to different taxonomies. In this example we use the Vessel Information System (VIS) by DNV-GL to map asset data, i.e., representation and states. VIS follows an operational view and organizes the data primarily according to a functional hierarchy. The data packages in this example contain tags that allow them to be mapped to the exact functional leaf inside VIS. The final VIS hierarchy linking all the data packages is stored in a [JSON file](../blob/master/data/VIS.json). While VIS covers some monitoring systems for support of vessel operation, it doesn't model the various domains for the simulations that can be contained in a digital twin. Thus, we identify the web application for motion tracking with a [label](../blob/master/data/MotionTrackingApp.json), in this case `Motion response`. We expect to introduce new labels in future examples that will allow categorization of digital twin services, akin to a modern application store.
+
+
+
 
 # Asset representation
 The asset representation comprises metadata providing textual description about the ship and 3D models for visualization.
@@ -50,7 +56,7 @@ Motion tracking with positions from the demo [video](../blob/master/data/aquariu
 * [Metadata](../blob/master/data/aquarium/MotionTrackingChannel.json)
 * [Time series data](../blob/master/data/aquarium/MotionTrackingLog.json)
 
-**Wave basin**: the wave basin measures the PSV position in 6 DOF (surge, sway, heave, roll, pitch, yaw), the water elevation, the propulsion RPM, azimuth angles and target setpoint for the dynamic positioning. In order to reduce storage and streaming bandwidth, the wave characteristics were calculated and saved instead of the entire water elevation log. Furthermore, while the RPM and azimuth data are functional on the streaming application, they have not been saved during the experiments, so the corresponding log is unfortunately not available.
+**Wave basin**: the wave basin measures the PSV position in 6 DOF, the water elevation, the propulsion RPM, azimuth angles and target setpoint for the dynamic positioning. In order to reduce storage and streaming bandwidth, the wave characteristics were calculated and saved instead of the entire water elevation log. Furthermore, while the RPM and azimuth data are functional on the streaming application, they have not been saved during the experiments, so the corresponding log is unfortunately not available.
 
 Motion tracking and DP setpoint from the demo [video](../blob/master/data/basin/demo.mp4):
 * [Metadata](../blob/master/data/basin/MotionTrackingChannel.json)
@@ -61,7 +67,7 @@ Wave characteristics:
 * [Time series data](../blob/master/data/basin/WaveLog.json)
 
 # Analysis results
-
+The wave basin applications use the [results](../blob/master/data/basin/raw/force.4) of a motion response analysis performed with a boundary element method software. The results list the wave period, heading, amplitude response and phase response. In order to ease the understanding and use of such results, they have been [converted](../blob/master/libs/WAMIT_converter.js) to a [JSON file](../blob/master/data/basin/ResponseOperators.json) containing the same operators organized first according with period and and then with heading. While both files list the same results, the later version is easier to interpret and manipulate for both humans and web-based systems.
 
 # Web applications
 The web applications provide a dashboard for monitoring and control of the digital twin based on the data collected during the experiments. The dashboard displays a 3D visualization showing the current state of the experiment (ship position, waves, propulsion system) created with [Three.js](https://threejs.org/). It also provides a few charts created with [ZingChart](https://www.zingchart.com/) showing the positions as time series.
@@ -98,5 +104,5 @@ Motion tracking
 * https://docs.opencv.org/master/dd/d00/tutorial_js_video_display.html
 * https://docs.opencv.org/3.4/df/def/tutorial_js_meanshift.html
 
-Water shader visualization
+Ocean visualization
 * https://github.com/jbouny/ocean
