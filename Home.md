@@ -62,7 +62,7 @@ Wave characteristics:
 The wave basin applications use the [results](../blob/master/data/basin/raw/force.4) of a motion response analysis performed with a boundary element method software. The results list the wave period, heading, amplitude response and phase response. In order to ease the understanding and use of such results, they have been [converted](../blob/master/libs/WAMIT_converter.js) to a [JSON file](../blob/master/data/basin/ResponseOperators.json) containing the same operators organized first according with period and and then with heading. While both files list the same results, the later version is easier to interpret and manipulate for both humans and web-based systems.
 
 # Web applications
-The web applications provide a dashboard for monitoring and control of the digital twin based on the data collected during the experiments. The dashboard displays a 3D visualization showing the current state of the experiment (ship position, waves, propulsion system) created with [Three.js](https://threejs.org/). It also provides a few charts created with [ZingChart](https://www.zingchart.com/) showing the positions as time series.
+The web applications provide a dashboard for monitoring and control of the digital twin based on the data collected during the experiments. The dashboard displays a 3D visualization showing the current state of the experiment (ship position, waves, propulsion system) created with Three.js. It also provides a few charts created with ZingChart showing the positions as time series.
 
 ## Aquarium: monitoring dashboard
 The [monitoring application](https://shiplab.github.io/dt_cv/aquarium_demo) receives a video showing the boat and extracts its positions in 3 DOF with the computer vision algorithm Camshift. The app also shows some warnings in case any of the positions surpasses the threshold ranges specified in the motion tracking metadata. Three different modes are available in the application:
@@ -96,5 +96,7 @@ Motion tracking
 * https://docs.opencv.org/master/dd/d00/tutorial_js_video_display.html
 * https://docs.opencv.org/3.4/df/def/tutorial_js_meanshift.html
 
-Ocean visualization
+Visualization libraries
+* https://threejs.org/
 * https://github.com/jbouny/ocean
+* https://www.zingchart.com/
