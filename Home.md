@@ -96,7 +96,7 @@ Motion tracking
 * https://docs.opencv.org/master/dd/d00/tutorial_js_video_display.html
 * https://docs.opencv.org/3.4/df/def/tutorial_js_meanshift.html
 
-Visualization libraries
+Visualizations
 * https://threejs.org/
 * https://github.com/jbouny/ocean
 * https://www.zingchart.com/
