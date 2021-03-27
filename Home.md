@@ -78,11 +78,8 @@ During experiments, the digital twin app can be used to perform some basic optim
 ## Wave basin: experiment replay
 The [experiment replay](https://shiplab.github.io/dt_cv/basin_client) shows a demo with a video recording of an experiment, the corresponding data and some validation plots. The page briefly introduces the experimental setup and simplifications. 
 
-# Annex 1: streaming configuration
+# Annex: streaming configuration
 Read about the [[streaming configuration]].
-
-# Annex 2: sensor log templates
-Access the [[ISO 19848 templates]].
 
 # References
 Standards
