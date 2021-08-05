@@ -68,7 +68,7 @@ The web applications provide a dashboard for monitoring and control of the digit
 The [monitoring application](https://shiplab.github.io/dt_cv/aquarium_demo) receives a video showing the boat and extracts its positions in 3 DOF with the computer vision algorithm Camshift. The app also shows some warnings in case any of the positions surpasses the threshold ranges specified in the motion tracking metadata. Three different modes are available in the application:
 * Demo: plays a video excerpt recorded from the aquarium setup and shows the corresponding boat positions stored in a demo log. The purpose of this mode is to illustrate the app functionality. It does not execute the Camshift algorithm, as the positions have already been stored in a JSON log.
 * Capture from webcam: processes the video captured by the camera plugged to the computer.
-* Connect to stream: fetches the video from a remote server connected to the aquarium setup. This functionality is currently working only on the Eduroam network at NTNU in Ålesund.
+* Connect to stream: fetches the video from a remote server connected to the aquarium setup. This functionality is currently working only locally on the Eduroam network at NTNU in Ålesund.
 
 ## Wave basin
 
