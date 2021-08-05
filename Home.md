@@ -83,7 +83,6 @@ Standards
 * https://data.dnvgl.com/dnvgl-vis/
 * https://www.khronos.org/gltf/
 * https://www.3dsystems.com/quickparts/learning-center/what-is-stl-file
-* https://www.iso.org/standard/66405.html
 * https://www.iso.org/standard/66406.html
 
 Motion tracking
