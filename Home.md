@@ -70,12 +70,14 @@ The [monitoring application](https://shiplab.github.io/dt_cv/aquarium_demo) rece
 * Capture from webcam: processes the video captured by the camera plugged to the computer.
 * Connect to stream: fetches the video from a remote server connected to the aquarium setup. This functionality is currently working only on the Eduroam network at NTNU in Ålesund.
 
-## Wave basin: monitoring and control dashboard
+## Wave basin
+
+### Monitoring and control dashboard
 The [interface](https://shiplab.github.io/dt_cv/basin_client) is used to monitor and control the model PSV during an experiment. It shows a 3D visualization with ship motions and propulsion system parameters in real-time and also allows the user to define a setpoint for station keeping with the DP system. This interface proved very useful by allowing debugging and testing of the experimental setup. For example, it helped to identify if the model was drifting towards an undesired position out of the field of view of the motion tracking system and thus risking getting out of control by breaking the DP feedback loop. The situations could then be quickly addressed from the appication itself.
 
 During experiments, the digital twin app can be used to perform some basic optimization of motion response. The user selects a decoupled motion mode they desire to minimize and the application maneuvers the ship towards the heading which will minimize that motion mode based on the stored BEM results. In the future the optimization could be improved to minimize the coupled motions on a given position of the ship, for example, the point where a crane is being operated.
 
-## Wave basin: experiment replay
+### Experiment replay
 The [experiment replay](https://shiplab.github.io/dt_cv/basin_client) shows a demo with a video recording of an experiment, the corresponding data and some validation plots. The page briefly introduces the experimental setup and simplifications. 
 
 # Annex: streaming configuration
