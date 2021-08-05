@@ -3,7 +3,6 @@ This repo presents two early examples of standard-based digital twins. The first
 # Data content
 You will notice that the data from both examples follows a [similar organization](../tree/master/data): it is listed in JSON packages containing descriptive metadata, content and links to external files when necessary. At this stage the files are stored in a local folder, but in future examples a database might be used. The content in a digital twin can be organized in four groups: digital representation of the asset, measured states from the asset, measured states from its operating environment and the simulations or analyses making use of such data. These categories are listed on the `Schema.json` files inside each folder. The schemas group the packages according to their domain and following a flat hierarchy. Each data package contains a few identification tags which can be used to map them to different taxonomies, e.g., functional, physical or spatial. This modular approach aims to enable gradual development of digital twins with flexibility for customization of taxonomies.
 
-# Vessel Information System
 The main taxonomy adopted in the examples is the Vessel Information System (VIS), provided by DNV. VIS covers both asset representation and states. It follows an operational view and organizes the data primarily according to a functional hierarchy. The tags contained by the data packages allow them to be mapped to the exact functional leaf inside VIS and the final hierarchy linking all the packages is stored in a JSON file. On the other hand, simulation domains and environment data are out of scope for VIS, so they need to be covered by complementary taxonomies. Thus, we identify the wave data and web simulation with labels, respectively `Wave` and `Motion response`. These categorizations might be further expanded in future examples.
 
 # Asset representation
@@ -80,7 +79,7 @@ Read about the [[streaming configuration]].
 
 # References
 Standards
-* https://data.dnvgl.com/dnvgl-vis/
+* https://data.dnvgl.com/dnv-vis/
 * https://www.khronos.org/gltf/
 * https://www.3dsystems.com/quickparts/learning-center/what-is-stl-file
 * https://www.iso.org/standard/66406.html
