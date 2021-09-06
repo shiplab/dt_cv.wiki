@@ -75,7 +75,15 @@ During experiments, the digital twin app can be used to perform some basic optim
 **Wave basin ([experiment replay](https://shiplab.github.io/dt_cv/basin_demo))**: shows a demo with a video recording of an experiment, the corresponding data and some validation plots. The page briefly introduces the experimental setup and simplifications. 
 
 # Annex: streaming configuration
-Read about the [[streaming configuration]].
+## Aquarium
+
+The application supports streaming of the aquarium video, so the monitoring can be accessed from different machines. The [VLC media player](https://www.videolan.org/vlc/index.html) was configured to capture and stream the video according to the instructions on [this page](https://www.lifewire.com/set-up-webcam-web-page-3464515). However, as a default configuration of web-browsers, a client cannot manipulate the streamed video with the computer vision algorithm if it comes from a source outside the localhost (see Cross-Origin Resource Sharing or CORS). We used [NGINX](https://www.nginx.com/) to set up a reverse proxy which adds the CORS headings, allowing the video to be processed by the monitoring application. You can access the NGINX configuration file [here](../blob/master/streaming/nginx.conf).
+
+## Wave basin
+
+A [Python bridge](../blob/master/streaming/udp2web.py) was developed to establish the communication between the measuring systems and the digital twin interface. The communication from the side of the measuring systems is established via UDP, and from the side of the web interface it occurs via WebSockets. The bridge receives the DP and water elevation measurements in different threads and retransmits them to the digital twin interface. When receiving the water elevation signal, it calculates the wave characteristics and then sends to the client only the period, height and phase, thus reducing the necessary communication bandwidth. The DP setpoint defined by the user is also handled by the bridge, which receives it from the web interface and sends it forward to the DP control system.
+
+
 
 # References
 Standards
