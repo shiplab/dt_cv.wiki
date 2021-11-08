@@ -78,7 +78,7 @@ During experiments, the digital twin app can be used to perform some basic optim
 
 **Aquarium**: the application supports streaming of the aquarium video, so the monitoring can be accessed from different machines. The [VLC media player](https://www.videolan.org/vlc/index.html) was configured to capture and stream the video according to the instructions on [this page](https://www.lifewire.com/set-up-webcam-web-page-3464515). However, as a default configuration of web-browsers, a client cannot manipulate the streamed video with the computer vision algorithm if it comes from a source outside the localhost (see Cross-Origin Resource Sharing or CORS). We used [NGINX](https://www.nginx.com/) to set up a reverse proxy which adds the CORS headings, allowing the video to be processed by the monitoring application. You can access the NGINX configuration file [here](../blob/master/streaming/nginx.conf).
 
-To setup a Raspberry Pi as streaming server. First, we connected it to NTNU's Eduroam by following [this tutorial](https://autottblog.wordpress.com/raspberry-pi-arduino/connecting-raspberry-pi-to-eduroam/). In short, edit `/etc/wpa_supplicant/wpa_supplicant.conf` to append the following lines:
+It is possible to set a Raspberry Pi as streaming server. First, connect it to NTNU's Eduroam by following [this tutorial](https://autottblog.wordpress.com/raspberry-pi-arduino/connecting-raspberry-pi-to-eduroam/). In short, edit `/etc/wpa_supplicant/wpa_supplicant.conf` to append the following lines:
 ```
 network={
   identity="username@ntnu.no"
