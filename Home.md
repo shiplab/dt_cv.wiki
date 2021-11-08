@@ -78,6 +78,27 @@ During experiments, the digital twin app can be used to perform some basic optim
 
 **Aquarium**: the application supports streaming of the aquarium video, so the monitoring can be accessed from different machines. The [VLC media player](https://www.videolan.org/vlc/index.html) was configured to capture and stream the video according to the instructions on [this page](https://www.lifewire.com/set-up-webcam-web-page-3464515). However, as a default configuration of web-browsers, a client cannot manipulate the streamed video with the computer vision algorithm if it comes from a source outside the localhost (see Cross-Origin Resource Sharing or CORS). We used [NGINX](https://www.nginx.com/) to set up a reverse proxy which adds the CORS headings, allowing the video to be processed by the monitoring application. You can access the NGINX configuration file [here](../blob/master/streaming/nginx.conf).
 
+To setup a Raspberry Pi as streaming server. First, we connected it to NTNU's Eduroam by following [this tutorial](https://autottblog.wordpress.com/raspberry-pi-arduino/connecting-raspberry-pi-to-eduroam/). In short, edit `/etc/wpa_supplicant/wpa_supplicant.conf` to append the following lines:
+```
+network={
+  identity="username@ntnu.no"
+  password="password"
+  eap=PEAP
+  phase1="peaplabel=0"
+  phase2="auth=MSCHAPV2"
+  priority=999
+  disabled=0
+  ssid="eduroam"
+  scan_ssid=0
+  mode=0
+  auth_alg=OPEN
+  proto=RSN
+  pairwise=CCMP
+  key_mgmt=WPA-EAP
+  proactive_key_caching=1
+}
+```
+
 **Wave basin**: a [Python bridge](../blob/master/streaming/udp2web.py) was developed to establish the communication between the measuring systems and the digital twin interface. The communication from the side of the measuring systems is established via UDP, and from the side of the web interface it occurs via WebSockets. The bridge receives the DP and water elevation measurements in different threads and retransmits them to the digital twin interface. When receiving the water elevation signal, it calculates the wave characteristics and then sends to the client only the period, height and phase, thus reducing the necessary communication bandwidth. The DP setpoint defined by the user is also handled by the bridge, which receives it from the web interface and sends it forward to the DP control system.
 
 # Academic publications
