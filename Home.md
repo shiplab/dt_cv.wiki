@@ -99,6 +99,8 @@ network={
 }
 ```
 
+You might also configure the computer to stream the webcam automatically after boot. First, set NGINX as a service to launch automatically after boot. Then, specify a [service](../blob/master/streaming/webcam-stream.service) to wait until the network connections are ready and then start streaming the webcam with VLC. Configure the system to execute the service automatically on startup.
+
 **Wave basin**: a [Python bridge](../blob/master/streaming/udp2web.py) was developed to establish the communication between the measuring systems and the digital twin interface. The communication from the side of the measuring systems is established via UDP, and from the side of the web interface it occurs via WebSockets. The bridge receives the DP and water elevation measurements in different threads and retransmits them to the digital twin interface. When receiving the water elevation signal, it calculates the wave characteristics and then sends to the client only the period, height and phase, thus reducing the necessary communication bandwidth. The DP setpoint defined by the user is also handled by the bridge, which receives it from the web interface and sends it forward to the DP control system.
 
 # Academic publications
