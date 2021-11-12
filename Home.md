@@ -74,7 +74,7 @@ During experiments, the digital twin app can be used to perform some basic optim
 
 **Wave basin ([experiment replay](https://shiplab.github.io/dt_cv/basin_demo))**: shows a demo with a video recording of an experiment, the corresponding data and some validation plots. The page briefly introduces the experimental setup and simplifications. 
 
-# Annex: streaming configuration
+# Appendix: streaming configuration
 
 **Aquarium**: the application supports streaming of the aquarium video, so the monitoring can be accessed from different machines. The [VLC media player](https://www.videolan.org/vlc/index.html) was configured to capture and stream the video according to the instructions on [this page](https://www.lifewire.com/set-up-webcam-web-page-3464515). However, as a default configuration of web-browsers, a client cannot manipulate the streamed video with the computer vision algorithm if it comes from a source outside the localhost (see Cross-Origin Resource Sharing or CORS). We used [NGINX](https://www.nginx.com/) to set up a reverse proxy which adds the CORS headings, allowing the video to be processed by the monitoring application. You can access the NGINX configuration file [here](../blob/master/streaming/nginx.conf).
 
