@@ -107,6 +107,18 @@ You might also configure the computer to start streaming the webcam automaticall
 
 * [Link to final version.](https://doi.org/10.7148/2020-0207) Reference:
 ```
+@Article{Fonseca2022,
+  author    = {{\'{I}}caro Arag{\~{a}}o Fonseca and Henrique Murilo Gaspar and Pedro Cardozo de Mello and Humberto Akira Uehara Sasaki},
+  journal   = {Computer-Aided Design},
+  title     = {A Standards-Based Digital Twin of an Experiment with a Scale Model Ship},
+  year      = {2022},
+  month     = {apr},
+  pages     = {103191},
+  volume    = {145},
+  doi       = {10.1016/j.cad.2021.103191},
+  publisher = {Elsevier {BV}},
+}
+
 @InProceedings{Fonseca2020,
   author    = {Icaro A. Fonseca and Henrique M. Gaspar},
   booktitle = {{ECMS} 2020 Proceedings edited by Mike Steglich, Christian Mueller, Gaby Neumann, Mathias Walther},
