@@ -118,6 +118,7 @@ You might also configure the computer to start streaming the webcam automaticall
   doi       = {10.1016/j.cad.2021.103191},
   publisher = {Elsevier {BV}},
 }
+```
 
 2. [Link to final version.](https://doi.org/10.7148/2020-0207) Reference:
 ```
