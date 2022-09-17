@@ -105,7 +105,7 @@ You might also configure the computer to start streaming the webcam automaticall
 
 # Academic publications
 
-* [Link to final version.](https://doi.org/10.7148/2020-0207) Reference:
+1. [Link to final version.](https://doi.org/10.1016/j.cad.2021.103191) Reference:
 ```
 @Article{Fonseca2022,
   author    = {{\'{I}}caro Arag{\~{a}}o Fonseca and Henrique Murilo Gaspar and Pedro Cardozo de Mello and Humberto Akira Uehara Sasaki},
@@ -119,6 +119,8 @@ You might also configure the computer to start streaming the webcam automaticall
   publisher = {Elsevier {BV}},
 }
 
+2. [Link to final version.](https://doi.org/10.7148/2020-0207) Reference:
+```
 @InProceedings{Fonseca2020,
   author    = {Icaro A. Fonseca and Henrique M. Gaspar},
   booktitle = {{ECMS} 2020 Proceedings edited by Mike Steglich, Christian Mueller, Gaby Neumann, Mathias Walther},
